@@ -1,0 +1,12 @@
+# Dependencias (son miles de archivos, nunca se suben)
+node_modules/
+
+# Compilación (el código JS generado)
+dist/
+
+# Variables de entorno (¡SECRETOS!)
+.env
+
+# Logs y sistemas operativos
+.DS_Store
+*.log
